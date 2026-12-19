@@ -1,31 +1,50 @@
----
-layout: compress
----
-
-{% include base_path %}
-
-<!doctype html>
-<html lang="{{ site.locale | slice: 0,2 }}" class="no-js">
-  <head>
-    {% include head.html %}
-    {% include head/custom.html %}
-  </head>
-
-  <body>
-
-    {% include browser-upgrade.html %}
-    {% include masthead.html %}
-
-    {{ content }}
-
-    <div class="page__footer">
-      <footer>
-        {% include footer/custom.html %}
-        {% include footer.html %}
-      </footer>
+<!DOCTYPE html>
+<html lang="{{ site.lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title %}{{ page.title }} | {% endif %}{{ site.title }}</title>
+  <meta name="description" content="{{ page.summary | default: site.description | strip_html }}">
+  <link rel="icon" type="image/svg+xml" href="{{ '/assets/favicon.svg' | relative_url }}">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;700&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap">
+  <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav__inner">
+      <a class="nav__brand" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+      <nav class="nav__links" aria-label="Sections">
+        <a href="{{ '/#about' | relative_url }}">About</a>
+        <a href="{{ '/#research' | relative_url }}">Research</a>
+        <a href="{{ '/#publications' | relative_url }}">Publications</a>
+        <a href="{{ '/#projects' | relative_url }}">Projects</a>
+      </nav>
     </div>
+  </header>
 
-    {% include scripts.html %}
+  <main>
+    {{ content }}
+  </main>
 
-  </body>
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div>
+        <h2 class="footer__title">Where to find me</h2>
+        <p class="footer__text">
+          {% for line in site.data.profile.footer.lines %}{{ line }}{% unless forloop.last %}<br>{% endunless %}{% endfor %}
+        </p>
+      </div>
+      <div class="footer__right">
+        <div class="footer__links">
+          {% for l in site.data.profile.links %}
+          <a href="{{ l.url }}" aria-label="{{ l.label }}">{% include icon.html name=l.icon %}</a>
+          {% endfor %}
+        </div>
+        <p class="footer__copy">&copy; {{ site.time | date: "%Y" }} {{ site.data.profile.name }}</p>
+      </div>
+    </div>
+  </footer>
+</body>
 </html>

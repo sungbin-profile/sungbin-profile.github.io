@@ -1,0 +1,84 @@
+---
+layout: default
+---
+{% assign p = site.data.profile %}
+
+<section id="about" class="container hero">
+  <div class="hero__photo">
+    {% if p.photo and p.photo != "" %}
+    <img src="{{ '/assets/' | append: p.photo | relative_url }}" alt="{{ p.name }}">
+    {% else %}
+    <span aria-hidden="true">{{ p.initials }}</span>
+    {% endif %}
+  </div>
+  <div class="hero__body">
+    <h1 class="hero__name">{{ p.name }} <span class="hero__ko">{{ p.name_ko }}</span></h1>
+    <p class="hero__role">{{ p.role }} · {{ p.affiliation }}</p>
+    {% for para in p.bio %}
+    <p class="hero__bio">{{ para }}</p>
+    {% endfor %}
+    <div class="hero__links">
+      {% for l in p.links %}
+      <a class="btn" href="{{ l.url }}">{% include icon.html name=l.icon %} {{ l.label }}</a>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section id="research" class="container section">
+  <h2 class="section__title">Research Interests</h2>
+  <div class="interests">
+    {% for i in p.interests %}
+    <div class="interest">
+      <div class="interest__icon">{% include icon.html name=i.icon %}</div>
+      <div>
+        <h3 class="interest__title">{{ i.title }}</h3>
+        <p class="interest__text">{{ i.text }}</p>
+      </div>
+    </div>
+    {% endfor %}
+  </div>
+</section>
+
+<section id="education" class="container section">
+  <h2 class="section__title">Education</h2>
+  <ul class="list">
+    {% for e in p.education %}
+    <li class="card">
+      <p class="meta">{{ e.period }}</p>
+      <h3 class="card__title">{{ e.degree }}</h3>
+      <p class="card__sub">{{ e.school }}</p>
+      {% if e.detail %}<p class="card__sub">{{ e.detail }}</p>{% endif %}
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+
+<section id="publications" class="container section">
+  <h2 class="section__title">Publications</h2>
+  <ul class="pubs">
+    {% for pub in p.publications %}
+    <li class="pub">
+      <p class="meta">{{ pub.date }}</p>
+      <h3 class="pub__title">{% if pub.url %}<a href="{{ pub.url }}">{{ pub.title }}</a>{% else %}{{ pub.title }}{% endif %}</h3>
+      <p class="pub__authors">{{ pub.authors }}</p>
+      <p class="pub__venue">{{ pub.venue }}</p>
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+
+<section id="projects" class="container section">
+  <h2 class="section__title">Projects</h2>
+  <ul class="list">
+    {% assign projects = site.projects | sort: "order" %}
+    {% for proj in projects %}
+    <li class="card">
+      <p class="meta">{{ proj.period }}</p>
+      <h3 class="card__title">{{ proj.title }}</h3>
+      <p class="card__sub">{{ proj.summary }}</p>
+      <a class="btn" href="{{ proj.url | relative_url }}">Learn More {% include icon.html name="arrow" %}</a>
+    </li>
+    {% endfor %}
+  </ul>
+</section>

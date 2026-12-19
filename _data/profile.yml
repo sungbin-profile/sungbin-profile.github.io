@@ -1,0 +1,52 @@
+# 첫 화면에 나오는 내용. 이 파일만 고치면 사이트가 바뀝니다.
+
+name: "Sungbin Kim"
+name_ko: "김성빈"
+initials: "SK"
+photo: ""            # 사진을 쓰려면 assets/ 에 넣고 파일 이름을 적기 (예: "profile.jpg")
+role: "M.S. Student"
+affiliation: "P4C Lab, Kangwon National University"
+
+bio:
+  - >-
+    I'm an M.S. student in the <a href="https://knu-p4c-lab.github.io">P4C Lab</a>
+    at Kangwon National University, advised by Prof. Woohyeok Choi.
+    My interests are in human-computer interaction and reinforcement learning.
+  - >-
+    Recently I have been training reinforcement learning agents for game-like control tasks,
+    and running user studies on how people perceive machine-generated images.
+
+links:
+  - { label: "GitHub",  icon: "github", url: "https://github.com/tjdqls0508" }
+  - { label: "P4C Lab", icon: "home",   url: "https://knu-p4c-lab.github.io" }
+  # - { label: "Email", icon: "mail", url: "mailto:you@example.com" }
+
+interests:
+  - title: "Reinforcement Learning"
+    icon: "loop"
+    text: "Training agents with value-based and policy-gradient methods, with attention to what the agent observes and how training is staged."
+  - title: "Human-Computer Interaction"
+    icon: "person"
+    text: "Designing and running user studies, and building the web tools that collect the data."
+  - title: "Explainable AI"
+    icon: "eye"
+    text: "Comparing model attributions with what people actually notice."
+
+education:
+  - degree: "M.S. in Computer Science and Engineering"
+    school: "Kangwon National University"
+    detail: "P4C Lab · Advisor: Prof. Woohyeok Choi"
+    period: "Present"
+
+publications:
+  - date: "February 2025"
+    title: "Adorable Visualization of Multimodal Data"
+    authors: "<strong>Sungbin Kim</strong>, Woohyeok Choi"
+    venue: "Proceedings of HCI Korea 2025 (HCIK '25), 1356–1362"
+    url: "https://knu-p4c-lab.github.io/publications/"
+
+footer:
+  lines:
+    - "Kangwon National University (Chuncheon Campus)"
+    - "Dept. of Computer Science and Engineering"
+    - "P4C Lab"
