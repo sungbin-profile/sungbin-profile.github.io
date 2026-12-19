@@ -3,7 +3,7 @@
 name: "Sungbin Kim"
 name_ko: "김성빈"
 initials: "SK"
-photo: ""            # 사진을 쓰려면 assets/ 에 넣고 파일 이름을 적기 (예: "profile.jpg")
+photo: "profile.jpg"            # 사진을 쓰려면 assets/ 에 넣고 파일 이름을 적기 (예: "profile.jpg")
 role: "M.S. Student"
 affiliation: "P4C Lab, Kangwon National University"
 
