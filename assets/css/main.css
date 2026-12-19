@@ -115,6 +115,11 @@ svg { width: 1.1em; height: 1.1em; flex: none; }
 .prose li::marker { color: var(--accent); }
 .prose strong { color: var(--text); font-weight: 600; }
 
+/* 캘린더 */
+.calendar { padding-bottom: 5rem; }
+.calendar__frame { background: #fff; border: 1px solid var(--border); border-radius: .5rem; overflow: hidden; }
+.calendar__frame iframe { display: block; width: 100%; height: 40rem; border: 0; }
+
 /* 하단 */
 .footer { background: var(--surface); margin-top: 2rem; }
 .footer__inner { display: flex; justify-content: space-between; align-items: flex-end; gap: 2rem; flex-wrap: wrap; padding-top: 2.5rem; padding-bottom: 2.5rem; }

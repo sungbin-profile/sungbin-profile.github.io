@@ -8,6 +8,7 @@ Sungbin Kim의 개인 웹사이트입니다. 연구실 홈페이지([knu-p4c-lab
 |---|---|
 | 이름, 소개 글, 링크, 연구 관심사, 학력, 논문 | `_data/profile.yml` |
 | 프로젝트 | `_projects/`에 `.md` 파일 추가 (`order` 값 순서대로 표시) |
+| 구글 캘린더 | `_data/profile.yml`의 `calendar.embed_url`에 삽입 주소 붙여넣기 |
 | 프로필 사진 | `assets/`에 사진을 넣고 `_data/profile.yml`의 `photo`에 파일 이름 적기 |
 | 색, 글꼴, 간격 | `assets/css/main.css` 맨 위 `:root` |
 | 상단 메뉴, 하단 | `_layouts/default.html` |

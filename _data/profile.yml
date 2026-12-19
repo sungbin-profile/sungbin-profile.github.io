@@ -19,7 +19,7 @@ bio:
 links:
   - { label: "GitHub",  icon: "github", url: "https://github.com/tjdqls0508" }
   - { label: "P4C Lab", icon: "home",   url: "https://knu-p4c-lab.github.io" }
-  - { label: "Email", icon: "mail", url: "sungbin.kim@kangwon.ac.kr" }
+  - { label: "Email", icon: "mail", url: "mailto:sungbin.kim@kangwon.ac.kr" }
 
 interests:
   - title: "Reinforcement Learning"
@@ -44,6 +44,11 @@ publications:
     authors: "<strong>Sungbin Kim</strong>, Woohyeok Choi"
     venue: "Proceedings of HCI Korea 2025 (HCIK '25), 1356–1362"
     url: "https://knu-p4c-lab.github.io/publications/"
+
+# 구글 캘린더. "설정 > 캘린더 통합 > 캘린더 삽입" 에서 받은 iframe 코드의 src="..." 안의 주소만 붙여넣기.
+# 비워 두면 Calendar 페이지에 "준비 중" 문구만 나옵니다.
+calendar:
+  embed_url: ""
 
 footer:
   lines:

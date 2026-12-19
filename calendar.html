@@ -1,0 +1,16 @@
+---
+layout: default
+title: "Calendar"
+permalink: /calendar/
+---
+{% assign cal = site.data.profile.calendar %}
+<section class="container section calendar">
+  <h1 class="section__title">Calendar</h1>
+  {% if cal.embed_url and cal.embed_url != "" %}
+  <div class="calendar__frame">
+    <iframe src="{{ cal.embed_url }}" title="Google Calendar" loading="lazy"></iframe>
+  </div>
+  {% else %}
+  <p class="hero__bio">The calendar is not available yet.</p>
+  {% endif %}
+</section>
