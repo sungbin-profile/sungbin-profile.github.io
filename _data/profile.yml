@@ -19,7 +19,7 @@ bio:
 links:
   - { label: "GitHub",  icon: "github", url: "https://github.com/tjdqls0508" }
   - { label: "P4C Lab", icon: "home",   url: "https://knu-p4c-lab.github.io" }
-  # - { label: "Email", icon: "mail", url: "mailto:you@example.com" }
+  - { label: "Email", icon: "mail", url: "sungbin.kim@kangwon.ac.kr" }
 
 interests:
   - title: "Reinforcement Learning"
