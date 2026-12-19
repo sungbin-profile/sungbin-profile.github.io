@@ -3,8 +3,8 @@ title: "Sungbin Kim"
 description: "Sungbin Kim — M.S. student at the P4C Lab, Kangwon National University"
 lang: "en"
 
-url: "https://tjdqls0508.github.io"
-baseurl: "/sungbin_profile.github.io"   # 저장소 이름을 tjdqls0508.github.io 로 바꾸면 "" 로 비울 것
+url: "https://sungbin-profile.github.io"
+baseurl: ""   # 저장소 이름이 <조직이름>.github.io 이면 비워 둠
 
 collections:
   projects:

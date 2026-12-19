@@ -1,4 +1,4 @@
-# sungbin_profile.github.io
+# sungbin-profile.github.io
 
 Sungbin Kim의 개인 웹사이트입니다. 연구실 홈페이지([knu-p4c-lab.github.io](https://knu-p4c-lab.github.io))와 같은 색·글꼴 체계를 쓰는 Jekyll 사이트이며, 외부 테마 없이 직접 만든 레이아웃 두 개와 CSS 한 개로 되어 있습니다.
 
