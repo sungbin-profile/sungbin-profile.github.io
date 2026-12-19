@@ -48,7 +48,7 @@ publications:
 # 구글 캘린더. "설정 > 캘린더 통합 > 캘린더 삽입" 에서 받은 iframe 코드의 src="..." 안의 주소만 붙여넣기.
 # 비워 두면 Calendar 페이지에 "준비 중" 문구만 나옵니다.
 calendar:
-  embed_url: "https://calendar.google.com/calendar/u/0?cid=YTAxMDI5MTY1MDU3QGdtYWlsLmNvbQ"
+  embed_url: "https://calendar.google.com/calendar/embed?src=YTAxMDI5MTY1MDU3QGdtYWlsLmNvbQ&ctz=Asia%2FSeoul&showTitle=0&showPrint=0"
 
 footer:
   lines:
