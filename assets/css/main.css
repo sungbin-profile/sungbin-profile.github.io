@@ -100,6 +100,35 @@ svg { width: 1.1em; height: 1.1em; flex: none; }
 .pub__authors strong { color: var(--text); font-weight: 600; }
 .pub__venue { font-family: var(--serif); font-size: .9375rem; font-style: italic; color: var(--muted); margin-top: .25rem; }
 
+/* 수상 */
+.awards { border-top: 1px solid var(--border); }
+.award { display: grid; grid-template-columns: 5.5rem 1fr auto; gap: .25rem 1.5rem; align-items: baseline; padding: 1rem 0; border-bottom: 1px solid var(--border); }
+.award__title { font-size: 1.0625rem; font-weight: 600; line-height: 1.5; }
+.award__title a { color: var(--text); text-decoration: none; }
+.award__title a:hover, .award__title a:focus-visible { color: var(--accent); }
+.award__ko { font-size: .875rem; font-weight: 400; color: var(--muted); margin-left: .25rem; }
+.award__host { font-family: var(--serif); font-size: .9375rem; color: var(--muted); margin-top: .125rem; }
+.award__prize { font-size: .875rem; font-weight: 600; color: #d1d5db; text-align: right; white-space: nowrap; }
+.award--top .award__prize { color: var(--accent); }
+
+/* 갤러리 */
+.gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; }
+.shot { display: flex; flex-direction: column; background: var(--surface); border: 1px solid var(--border); border-radius: .5rem; overflow: hidden; transition: border-color .15s, transform .15s; }
+.shot:hover { border-color: var(--muted); transform: translateY(-2px); }
+.shot__media { position: relative; aspect-ratio: 4 / 3; background: var(--bg); overflow: hidden; }
+.shot__media img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .3s; }
+.shot:hover .shot__media img { transform: scale(1.04); }
+.shot__blank { position: absolute; inset: 0; display: grid; place-items: center; color: var(--border); }
+.shot__blank svg { width: 3rem; height: 3rem; }
+.shot__kind { position: absolute; top: .625rem; left: .625rem; padding: .125rem .5rem; border-radius: .25rem; background: rgba(17, 24, 39, .85); color: var(--accent); font-size: .6875rem; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; }
+.shot__body { padding: 1rem 1.125rem 1.25rem; }
+.shot__title { font-size: 1rem; font-weight: 600; line-height: 1.4; margin-top: .25rem; }
+.shot__title a { color: var(--text); text-decoration: none; }
+.shot__title a:hover, .shot__title a:focus-visible { color: var(--accent); }
+.shot__text { font-family: var(--serif); font-size: .875rem; line-height: 1.6; color: var(--muted); margin-top: .375rem; }
+.shot__tags { margin-top: .75rem; gap: .375rem; }
+.shot__tags li { font-size: .75rem; }
+
 /* 프로젝트 상세 */
 .project { padding-top: 3.5rem; padding-bottom: 5rem; }
 .back { display: inline-block; margin-bottom: 2rem; color: var(--muted); font-size: .875rem; font-weight: 500; text-decoration: none; }
@@ -140,8 +169,12 @@ svg { width: 1.1em; height: 1.1em; flex: none; }
   .hero__name { font-size: 2.25rem; }
   .interests { grid-template-columns: 1fr; gap: 2rem; }
   .nav__links { gap: 1.25rem; font-size: .9375rem; }
+  .award { grid-template-columns: 1fr; gap: .125rem; }
+  .award__prize { text-align: left; white-space: normal; margin-top: .25rem; }
+  .gallery { grid-template-columns: 1fr; }
   .project__title { font-size: 1.75rem; }
   .footer__right { text-align: left; }
   .footer__links { justify-content: flex-start; }
 }
-@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+@media (min-width: 721px) and (max-width: 900px) { .gallery { grid-template-columns: repeat(2, 1fr); } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .shot, .shot__media img { transition: none; } .shot:hover, .shot:hover .shot__media img { transform: none; } }

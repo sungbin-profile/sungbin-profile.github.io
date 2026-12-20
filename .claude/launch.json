@@ -1,0 +1,6 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "preview", "runtimeExecutable": "python", "runtimeArgs": ["-m", "http.server", "4173", "--bind", "127.0.0.1", "--directory", "C:/Users/P4CLab/AppData/Local/Temp/claude/s/913648736394/scratchpad/preview/site"], "port": 4173 }
+  ]
+}

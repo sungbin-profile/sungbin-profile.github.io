@@ -68,6 +68,22 @@ layout: default
   </ul>
 </section>
 
+<section id="awards" class="container section">
+  <h2 class="section__title">Awards</h2>
+  <ul class="awards">
+    {% for a in p.awards %}
+    <li class="award{% if a.highlight %} award--top{% endif %}">
+      <p class="meta award__date">{{ a.date }}</p>
+      <div class="award__body">
+        <h3 class="award__title">{% if a.url %}<a href="{{ a.url }}">{{ a.title }}</a>{% else %}{{ a.title }}{% endif %}{% if a.title_ko %} <span class="award__ko" lang="ko">{{ a.title_ko }}</span>{% endif %}</h3>
+        <p class="award__host">{{ a.host }}</p>
+      </div>
+      <p class="award__prize">{{ a.prize }}</p>
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+
 <section id="projects" class="container section">
   <h2 class="section__title">Projects</h2>
   <ul class="list">
@@ -78,6 +94,30 @@ layout: default
       <h3 class="card__title">{{ proj.title }}</h3>
       <p class="card__sub">{{ proj.summary }}</p>
       <a class="btn" href="{{ proj.url | relative_url }}">Learn More {% include icon.html name="arrow" %}</a>
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+
+<section id="gallery" class="container section">
+  <h2 class="section__title">Gallery</h2>
+  <ul class="gallery">
+    {% for g in p.gallery %}
+    <li class="shot">
+      <div class="shot__media">
+        {% if g.image %}
+        <img src="{{ '/assets/gallery/' | append: g.image | relative_url }}" alt="{{ g.title }}" loading="lazy"{% if g.focus %} style="object-position: {{ g.focus }}"{% endif %}>
+        {% else %}
+        <span class="shot__blank" aria-hidden="true">{% include icon.html name="code" %}</span>
+        {% endif %}
+        {% if g.kind %}<span class="shot__kind">{{ g.kind }}</span>{% endif %}
+      </div>
+      <div class="shot__body">
+        <p class="meta">{{ g.date }}</p>
+        <h3 class="shot__title">{% if g.url %}<a href="{{ g.url }}">{{ g.title }}</a>{% else %}{{ g.title }}{% endif %}</h3>
+        {% if g.text %}<p class="shot__text">{{ g.text }}</p>{% endif %}
+        {% if g.tags %}<ul class="tags shot__tags">{% for t in g.tags %}<li>{{ t }}</li>{% endfor %}</ul>{% endif %}
+      </div>
     </li>
     {% endfor %}
   </ul>
