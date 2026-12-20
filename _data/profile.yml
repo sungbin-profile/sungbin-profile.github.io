@@ -31,9 +31,12 @@ interests:
   - title: "Explainable AI"
     icon: "eye"
     text: "Comparing model attributions with what people actually notice."
+  - title: "Football Analytics"
+    icon: "football"
+    text: "Analyzing football data to gain insights and improve team performance."
 
 education:
-  - degree: "M.S. in Computer Science and Engineering"
+  - degree: "M.S. in Data Science Department"
     school: "Kangwon National University"
     detail: "P4C Lab · Advisor: Prof. Woohyeok Choi"
     period: "Present"
@@ -57,5 +60,5 @@ calendar:
 footer:
   lines:
     - "Kangwon National University (Chuncheon Campus)"
-    - "Dept. of Computer Science and Engineering"
+    - "Dept. of Data Science"
     - "P4C Lab"
