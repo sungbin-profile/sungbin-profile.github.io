@@ -3,8 +3,9 @@ title: "Sheet Music Marketplace"
 order: 9
 kind: "Project"
 period: "Jan – Jun 2022"
-summary: "A demo web service for sharing and trading sheet music, built with Spring and JSP."
-images: []      # assets/gallery/ 에 사진을 넣고 파일 이름을 적기 (여러 장 가능)
+summary: "My first project after learning to code: a demo web service for sharing and trading sheet music, built with Spring and JSP."
+images:          # assets/gallery/ 안의 파일 이름. 여러 장 가능, 첫 장이 대표 사진
+  - "sheet-music.svg"
 tags:
   - "Java"
   - "Spring"
@@ -15,6 +16,8 @@ code: "https://github.com/tjdqls0508/ScoreManagementSystem-sms-"
 ---
 
 A sheet-music trading platform built with the Spring Framework and JSP: a web service where people who love music can share and trade scores.
+
+This was the first thing I built after learning to code. Everything in it was new to me, from setting up a database to getting a login page to work, and it is the project that showed me I enjoy building things.
 
 ## Details
 
