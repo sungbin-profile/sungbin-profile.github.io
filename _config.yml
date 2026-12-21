@@ -10,10 +10,15 @@ collections:
   projects:
     output: true
     permalink: /projects/:name/
+  gallery:
+    output: true
+    permalink: /gallery/:name/
 
 defaults:
   - scope: { path: "", type: "projects" }
     values: { layout: "project" }
+  - scope: { path: "", type: "gallery" }
+    values: { layout: "gallery" }
 
 markdown: kramdown
 exclude:

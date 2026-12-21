@@ -1,0 +1,16 @@
+---
+title: "On-Device Speech-to-Text"
+order: 10
+kind: "Project"
+period: "Oct 2020 – Aug 2021"
+summary: "An on-device system that records speech and summarizes it."
+images:          # assets/gallery/ 안의 파일 이름. 여러 장 가능, 첫 장이 대표 사진
+  - "on-device-stt.jpg"
+tags:
+  - "PyTorch"
+  - "Python"
+---
+
+A speech recording and summarization system that runs on the device itself. Speech is transcribed by an on-device speech-to-text model and the transcript is then summarized, so the audio does not have to leave the device.
+
+The photo is from a presentation of the idea at an ACE startup idea program.
