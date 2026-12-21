@@ -10,4 +10,4 @@ tags:
   - "Frontend"
 ---
 
-The 2023 KNU Region-Linked Startup Glocalthon, held August 2–4, 2023 at the Dogye Campus of Kangwon National University. I was the frontend developer in a team of three.
+The 2023 KNU Region-Linked Startup Glocalthon, held August 2–4, 2023 at the Dogye Campus of Kangwon National University. I was the frontend developer in a team of four.
