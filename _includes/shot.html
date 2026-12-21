@@ -1,0 +1,21 @@
+{% comment %} 갤러리 카드 한 장. 사용: {% include shot.html g=항목 %} {% endcomment %}
+{% assign g = include.g %}
+<li class="shot">
+  <a class="shot__link" href="{{ g.url | relative_url }}">
+    <div class="shot__media">
+      {% if g.images and g.images.size > 0 %}
+      <img src="{{ '/assets/gallery/' | append: g.images[0] | relative_url }}" alt="" loading="lazy"{% if g.focus %} style="object-position: {{ g.focus }}"{% endif %}>
+      {% else %}
+      <span class="shot__blank" aria-hidden="true">{% include icon.html name="code" %}</span>
+      {% endif %}
+      {% if g.kind %}<span class="shot__kind">{{ g.kind }}</span>{% endif %}
+      {% if g.images.size > 1 %}<span class="shot__count">{{ g.images.size }} photos</span>{% endif %}
+    </div>
+    <div class="shot__body">
+      <p class="meta">{{ g.period }}</p>
+      <h3 class="shot__title">{{ g.title }}</h3>
+      {% if g.summary %}<p class="shot__text">{{ g.summary }}</p>{% endif %}
+      {% if g.tags %}<ul class="tags shot__tags">{% for t in g.tags %}<li>{{ t }}</li>{% endfor %}</ul>{% endif %}
+    </div>
+  </a>
+</li>

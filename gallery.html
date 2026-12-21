@@ -1,0 +1,18 @@
+---
+layout: default
+title: "Gallery"
+permalink: /gallery/
+---
+{% comment %} 갤러리 전체 보기: 최신순, 연도별로 묶어서 표시 {% endcomment %}
+{% assign shots = site.gallery | sort: "date" | reverse %}
+{% assign years = shots | group_by_exp: "g", "g.date | date: '%Y'" %}
+<section class="container section">
+  <a class="back" href="{{ '/#gallery' | relative_url }}">&larr; Home</a>
+  <h1 class="section__title">Gallery</h1>
+  {% for y in years %}
+  <h2 class="year">{{ y.name }}</h2>
+  <ul class="gallery">
+    {% for g in y.items %}{% include shot.html g=g %}{% endfor %}
+  </ul>
+  {% endfor %}
+</section>
