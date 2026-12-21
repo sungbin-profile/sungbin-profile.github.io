@@ -1,6 +1,6 @@
 ---
 title: "Gangwon SW Festival"
-order: 2
+date: 2025-08-27    # 정렬 기준 날짜 (최신순). 화면에는 아래 period 가 표시됩니다
 kind: "Award"
 period: "Aug 2025"
 summary: "Poster Excellence Award at the first Gangwon SW Festival."

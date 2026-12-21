@@ -1,6 +1,6 @@
 ---
 title: "HCI Korea 2025"
-order: 5
+date: 2025-02-10    # 정렬 기준 날짜 (최신순). 화면에는 아래 period 가 표시됩니다
 kind: "Conference"
 period: "Feb 2025"
 summary: "My first conference as an author: \"Adorable Visualization of Multimodal Data\" appeared in the HCI Korea 2025 proceedings."

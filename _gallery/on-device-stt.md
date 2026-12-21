@@ -1,6 +1,6 @@
 ---
 title: "On-Device Speech-to-Text"
-order: 10
+date: 2021-08-01    # 정렬 기준 날짜 (최신순). 화면에는 아래 period 가 표시됩니다
 kind: "Project"
 period: "Oct 2020 – Aug 2021"
 summary: "An on-device system that records speech and summarizes it."

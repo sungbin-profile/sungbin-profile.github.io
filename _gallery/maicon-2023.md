@@ -1,6 +1,6 @@
 ---
 title: "MAICON 2023 Finals"
-order: 6
+date: 2023-11-29    # 정렬 기준 날짜 (최신순). 화면에는 아래 period 가 표시됩니다
 kind: "Competition"
 period: "Nov 2023"
 summary: "Deepfake video detection with ResNet. 14th place in the finals of the 2nd Military AI Competition."

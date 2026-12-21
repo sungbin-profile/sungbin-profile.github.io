@@ -1,6 +1,6 @@
 ---
 title: "Sheet Music Marketplace"
-order: 9
+date: 2022-06-30    # 정렬 기준 날짜 (최신순). 화면에는 아래 period 가 표시됩니다
 kind: "Project"
 period: "Jan – Jun 2022"
 summary: "My first project after learning to code: a demo web service for sharing and trading sheet music, built with Spring and JSP."

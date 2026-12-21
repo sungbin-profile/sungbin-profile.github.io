@@ -1,6 +1,6 @@
 ---
 title: "Fish Quality Classification"
-order: 7
+date: 2023-09-17    # 정렬 기준 날짜 (최신순). 화면에는 아래 period 가 표시됩니다
 kind: "Project"
 period: "Sep 2023"
 summary: "A fish quality classification model, planned and built in a team of four. Grand Prize at the ChatGPT Level-Up Bootcamp."

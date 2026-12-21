@@ -1,6 +1,6 @@
 ---
 title: "Kimno Namae wa: Are You Sure That Guy is Really Personalized"
-order: 4
+date: 2025-04-08    # 정렬 기준 날짜 (최신순). 화면에는 아래 period 가 표시됩니다
 kind: "Project"
 period: "Apr 2025"
 summary: "Does the label \"personalized for you\" change how people behave and feel, regardless of how personalized the recommendation really is?"

@@ -71,9 +71,10 @@ layout: default
 <section id="awards" class="container section">
   <h2 class="section__title">Awards</h2>
   <ul class="awards">
-    {% for a in p.awards %}
+    {% assign awards = p.awards | sort: "date" | reverse %}
+    {% for a in awards %}
     <li class="award{% if a.highlight %} award--top{% endif %}">
-      <p class="meta award__date">{{ a.date }}</p>
+      <p class="meta award__date">{{ a.date | date: "%b %Y" }}</p>
       <div class="award__body">
         <h3 class="award__title">{% if a.url %}<a href="{{ a.url }}">{{ a.title }}</a>{% else %}{{ a.title }}{% endif %}{% if a.title_ko %} <span class="award__ko" lang="ko">{{ a.title_ko }}</span>{% endif %}</h3>
         <p class="award__host">{{ a.host }}</p>
@@ -102,7 +103,7 @@ layout: default
 <section id="gallery" class="container section">
   <h2 class="section__title">Gallery</h2>
   <ul class="gallery">
-    {% assign shots = site.gallery | sort: "order" %}
+    {% assign shots = site.gallery | sort: "date" | reverse %}
     {% for g in shots %}
     <li class="shot">
       <a class="shot__link" href="{{ g.url | relative_url }}">

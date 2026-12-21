@@ -1,6 +1,6 @@
 ---
 title: "KNU Excellent Writing Competition"
-order: 1
+date: 2025-11-27    # 정렬 기준 날짜 (최신순). 화면에는 아래 period 가 표시됩니다
 kind: "Award"
 period: "Nov 2025"
 summary: "Top Excellence Award (2nd place) in the writing competition run by the KNU Writing Center."

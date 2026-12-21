@@ -1,6 +1,6 @@
 ---
 title: "KNU Startup Glocalthon"
-order: 8
+date: 2023-08-04    # 정렬 기준 날짜 (최신순). 화면에는 아래 period 가 표시됩니다
 kind: "Competition"
 period: "Aug 2023"
 summary: "A three-day region-linked startup hackathon at KNU. Frontend developer in a team of three."
