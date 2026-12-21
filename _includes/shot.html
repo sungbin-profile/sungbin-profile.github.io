@@ -1,4 +1,4 @@
-{% comment %} 갤러리 카드 한 장. 사용: {% include shot.html g=항목 %} {% endcomment %}
+{% comment %} 갤러리 카드 한 장. include 할 때 g 에 갤러리 항목을 넘겨서 사용 {% endcomment %}
 {% assign g = include.g %}
 <li class="shot">
   <a class="shot__link" href="{{ g.url | relative_url }}">
