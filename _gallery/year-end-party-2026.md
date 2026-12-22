@@ -20,6 +20,11 @@ images:          # assets/gallery/ 안의 파일 이름. 여러 장 가능, 첫 
   - "year-end-2026-13.jpg"
   - "year-end-2026-14.jpg"
   - "year-end-2026-15.jpg"
+  - "year-end-2026-16.jpg"
+  - "year-end-2026-17.jpg"
+  - "year-end-2026-18.jpg"
+  - "year-end-2026-19.jpg"
+  - "year-end-2026-20.jpg"
 # 아래는 한국어 모드에서 보이는 문구입니다. 지우면 영어가 그대로 나옵니다.
 title_ko: "2026 송년회 후기 (코스프레 있음)"
 kind_ko: "연구실 일상"
