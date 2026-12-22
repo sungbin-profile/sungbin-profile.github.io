@@ -13,27 +13,32 @@ layout: default
   </div>
   <div class="hero__body">
     <h1 class="hero__name">{{ p.name }} <span class="hero__ko">{{ p.name_ko }}</span></h1>
-    <p class="hero__role">{{ p.role }} · {{ p.affiliation }}</p>
-    {% for para in p.bio %}
-    <p class="hero__bio">{{ para }}</p>
-    {% endfor %}
+    {% capture role_en %}{{ p.role }} · {{ p.affiliation }}{% endcapture %}
+    {% capture role_ko %}{% if p.role_ko %}{{ p.affiliation_ko | default: p.affiliation }} · {{ p.role_ko }}{% endif %}{% endcapture %}
+    <p class="hero__role">{% include t.html en=role_en ko=role_ko %}</p>
+    {% if p.bio_ko %}
+    <div data-l="en">{% for para in p.bio %}<p class="hero__bio">{{ para }}</p>{% endfor %}</div>
+    <div data-l="ko">{% for para in p.bio_ko %}<p class="hero__bio">{{ para }}</p>{% endfor %}</div>
+    {% else %}
+    {% for para in p.bio %}<p class="hero__bio">{{ para }}</p>{% endfor %}
+    {% endif %}
     <div class="hero__links">
       {% for l in p.links %}
-      <a class="btn" href="{{ l.url }}">{% include icon.html name=l.icon %} {{ l.label }}</a>
+      <a class="btn" href="{{ l.url }}">{% include icon.html name=l.icon %} {% include t.html en=l.label ko=l.label_ko %}</a>
       {% endfor %}
     </div>
   </div>
 </section>
 
 <section id="research" class="container section">
-  <h2 class="section__title">Research Interests</h2>
+  <h2 class="section__title">{% include t.html en="Research Interests" ko="연구 관심사" %}</h2>
   <div class="interests">
     {% for i in p.interests %}
     <div class="interest">
       <div class="interest__icon">{% include icon.html name=i.icon %}</div>
       <div>
-        <h3 class="interest__title">{{ i.title }}</h3>
-        <p class="interest__text">{{ i.text }}</p>
+        <h3 class="interest__title">{% include t.html en=i.title ko=i.title_ko %}</h3>
+        <p class="interest__text">{% include t.html en=i.text ko=i.text_ko %}</p>
       </div>
     </div>
     {% endfor %}
@@ -41,25 +46,25 @@ layout: default
 </section>
 
 <section id="education" class="container section">
-  <h2 class="section__title">Education</h2>
+  <h2 class="section__title">{% include t.html en="Education" ko="학력" %}</h2>
   <ul class="list">
     {% for e in p.education %}
     <li class="card">
-      <p class="meta">{{ e.period }}</p>
-      <h3 class="card__title">{{ e.degree }}</h3>
-      <p class="card__sub">{{ e.school }}</p>
-      {% if e.detail %}<p class="card__sub">{{ e.detail }}</p>{% endif %}
+      <p class="meta">{% include t.html en=e.period ko=e.period_ko %}</p>
+      <h3 class="card__title">{% include t.html en=e.degree ko=e.degree_ko %}</h3>
+      <p class="card__sub">{% include t.html en=e.school ko=e.school_ko %}</p>
+      {% if e.detail %}<p class="card__sub">{% include t.html en=e.detail ko=e.detail_ko %}</p>{% endif %}
     </li>
     {% endfor %}
   </ul>
 </section>
 
 <section id="publications" class="container section">
-  <h2 class="section__title">Publications</h2>
+  <h2 class="section__title">{% include t.html en="Publications" ko="논문" %}</h2>
   <ul class="pubs">
     {% for pub in p.publications %}
     <li class="pub">
-      <p class="meta">{{ pub.date }}</p>
+      <p class="meta">{% include t.html en=pub.date ko=pub.date_ko %}</p>
       <h3 class="pub__title">{% if pub.url %}<a href="{{ pub.url }}">{{ pub.title }}</a>{% else %}{{ pub.title }}{% endif %}</h3>
       <p class="pub__authors">{{ pub.authors }}</p>
       <p class="pub__venue">{{ pub.venue }}</p>
@@ -69,45 +74,48 @@ layout: default
 </section>
 
 <section id="awards" class="container section">
-  <h2 class="section__title">Awards</h2>
+  <h2 class="section__title">{% include t.html en="Awards" ko="수상" %}</h2>
   <ul class="awards">
     {% assign awards = p.awards | sort: "date" | reverse %}
     {% for a in awards %}
+    {% capture date_en %}{{ a.date | date: "%b %Y" }}{% endcapture %}
+    {% capture date_ko %}{{ a.date | date: "%Y.%m" }}{% endcapture %}
+    {% capture title_en %}{{ a.title }}{% if a.title_ko %} <span class="award__ko" lang="ko">{{ a.title_ko }}</span>{% endif %}{% endcapture %}
     <li class="award{% if a.highlight %} award--top{% endif %}">
-      <p class="meta award__date">{{ a.date | date: "%b %Y" }}</p>
+      <p class="meta award__date">{% include t.html en=date_en ko=date_ko %}</p>
       <div class="award__body">
-        <h3 class="award__title">{% if a.url %}<a href="{{ a.url }}">{{ a.title }}</a>{% else %}{{ a.title }}{% endif %}{% if a.title_ko %} <span class="award__ko" lang="ko">{{ a.title_ko }}</span>{% endif %}</h3>
-        <p class="award__host">{{ a.host }}</p>
+        <h3 class="award__title">{% if a.url %}<a href="{{ a.url }}">{% include t.html en=title_en ko=a.title_ko %}</a>{% else %}{% include t.html en=title_en ko=a.title_ko %}{% endif %}</h3>
+        <p class="award__host">{% include t.html en=a.host ko=a.host_ko %}</p>
       </div>
-      <p class="award__prize">{{ a.prize }}</p>
+      <p class="award__prize">{% include t.html en=a.prize ko=a.prize_ko %}</p>
     </li>
     {% endfor %}
   </ul>
 </section>
 
 <section id="projects" class="container section">
-  <h2 class="section__title">Projects</h2>
+  <h2 class="section__title">{% include t.html en="Projects" ko="프로젝트" %}</h2>
   <ul class="list">
     {% assign projects = site.projects | sort: "order" %}
     {% for proj in projects %}
     <li class="card">
-      <p class="meta">{{ proj.period }}</p>
-      <h3 class="card__title">{{ proj.title }}</h3>
-      <p class="card__sub">{{ proj.summary }}</p>
-      <a class="btn" href="{{ proj.url | relative_url }}">Learn More {% include icon.html name="arrow" %}</a>
+      <p class="meta">{% include t.html en=proj.period ko=proj.period_ko %}</p>
+      <h3 class="card__title">{% include t.html en=proj.title ko=proj.title_ko %}</h3>
+      <p class="card__sub">{% include t.html en=proj.summary ko=proj.summary_ko %}</p>
+      <a class="btn" href="{{ proj.url | relative_url }}">{% include t.html en="Learn More" ko="자세히 보기" %} {% include icon.html name="arrow" %}</a>
     </li>
     {% endfor %}
   </ul>
 </section>
 
 <section id="gallery" class="container section">
-  <h2 class="section__title">Gallery</h2>
+  <h2 class="section__title">{% include t.html en="Gallery" ko="갤러리" %}</h2>
   {% comment %} 첫 페이지에는 최신 6개만. 나머지는 /gallery/ 에서 전체 보기 {% endcomment %}
   {% assign shots = site.gallery | sort: "date" | reverse %}
   <ul class="gallery">
     {% for g in shots limit: 6 %}{% include shot.html g=g %}{% endfor %}
   </ul>
   {% if shots.size > 6 %}
-  <p class="more"><a class="btn" href="{{ '/gallery/' | relative_url }}">View all {{ shots.size }} &rarr;</a></p>
+  <p class="more"><a class="btn" href="{{ '/gallery/' | relative_url }}"><span data-l="en">View all {{ shots.size }} &rarr;</span><span data-l="ko">전체 {{ shots.size }}개 보기 &rarr;</span></a></p>
   {% endif %}
 </section>

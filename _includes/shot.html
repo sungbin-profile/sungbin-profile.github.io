@@ -8,13 +8,13 @@
       {% else %}
       <span class="shot__blank" aria-hidden="true">{% include icon.html name="code" %}</span>
       {% endif %}
-      {% if g.kind %}<span class="shot__kind">{{ g.kind }}</span>{% endif %}
-      {% if g.images.size > 1 %}<span class="shot__count">{{ g.images.size }} photos</span>{% endif %}
+      {% if g.kind %}<span class="shot__kind">{% include t.html en=g.kind ko=g.kind_ko %}</span>{% endif %}
+      {% if g.images.size > 1 %}<span class="shot__count"><span data-l="en">{{ g.images.size }} photos</span><span data-l="ko">사진 {{ g.images.size }}장</span></span>{% endif %}
     </div>
     <div class="shot__body">
-      <p class="meta">{{ g.period }}</p>
-      <h3 class="shot__title">{{ g.title }}</h3>
-      {% if g.summary %}<p class="shot__text">{{ g.summary }}</p>{% endif %}
+      <p class="meta">{% include t.html en=g.period ko=g.period_ko %}</p>
+      <h3 class="shot__title">{% include t.html en=g.title ko=g.title_ko %}</h3>
+      {% if g.summary %}<p class="shot__text">{% include t.html en=g.summary ko=g.summary_ko %}</p>{% endif %}
       {% if g.tags %}<ul class="tags shot__tags">{% for t in g.tags %}<li>{{ t }}</li>{% endfor %}</ul>{% endif %}
     </div>
   </a>

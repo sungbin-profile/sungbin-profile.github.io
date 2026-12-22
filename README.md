@@ -26,3 +26,12 @@ Ruby 3.x가 필요합니다.
 bundle install
 bundle exec jekyll serve
 ```
+
+## 한국어 모드
+
+오른쪽 위 버튼으로 영어(기본)와 한국어를 바꿀 수 있습니다. 한국어 문구는 영어 항목과 같은 이름 뒤에 `_ko`를 붙여 적습니다.
+
+- `_data/profile.yml`: `role_ko`, `bio_ko`, `title_ko`, `text_ko`, `prize_ko` 등
+- `_gallery/`, `_projects/`의 `.md`: `title_ko`, `kind_ko`, `period_ko`, `summary_ko`, 본문은 `body_ko: |` 아래에 마크다운으로 작성
+
+`_ko` 항목이 없으면 한국어 모드에서도 영어가 그대로 나옵니다.

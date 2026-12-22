@@ -11,6 +11,25 @@ tags:
   - "TensorFlow"
   - "ResNet"
   - "Deepfake Detection"
+# 아래는 한국어 모드에서 보이는 문구입니다. 지우면 영어가 그대로 나옵니다.
+title_ko: "MAICON 2023 본선"
+kind_ko: "대회"
+period_ko: "2023.11"
+summary_ko: "ResNet으로 딥페이크 영상 탐지함. 제2회 국방 AI 경진대회 본선 14위."
+body_ko: |
+  과기정통부랑 국방부가 주최한 제2회 국방 AI 경진대회(MAICON) 본선임. 3인 팀으로 일반부 나갔고 나는 딥페이크 탐지 모델 맡았음.
+
+  ## 만든 것
+
+  ResNet 백본으로 학습시킨 딥페이크 영상 탐지 모델.
+
+  ## 결과
+
+  본선 14위.
+
+  ## 느낀 점
+
+  카이스트, 포스텍, 서울대, 고려대, 경희대 같은 데서 온 팀들이랑 붙었음. 본선 내내 그 사람들 옆에서 작업했는데 자극 제대로 받고 옴. 세상은 넓고 고수는 많음 ㄹㅇ
 ---
 
 The finals of the 2nd Military AI Competition (MAICON), hosted by the Ministry of Science and ICT and the Ministry of National Defense. I took part in the general division in a team of three and worked on the deepfake detection model.

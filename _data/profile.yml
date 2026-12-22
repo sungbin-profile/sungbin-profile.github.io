@@ -6,6 +6,9 @@ initials: "SK"
 photo: "profile.jpg"            # 사진을 쓰려면 assets/ 에 넣고 파일 이름을 적기 (예: "profile.jpg")
 role: "M.S. Student"
 affiliation: "P4C Lab, Kangwon National University"
+# 한국어 모드에서 보일 문구는 같은 이름 뒤에 _ko 를 붙여 적습니다. 없으면 영어가 그대로 나옵니다.
+role_ko: "석사과정"
+affiliation_ko: "강원대학교 P4C 연구실"
 
 bio:
   - >-
@@ -16,37 +19,62 @@ bio:
     Recently I have been training reinforcement learning agents for game-like control tasks,
     and running user studies on how people perceive machine-generated images.
 
+bio_ko:
+  - >-
+    강원대학교 <a href="https://knu-p4c-lab.github.io">P4C 연구실</a>에서
+    최우혁 교수님의 지도를 받고 있는 석사과정 학생입니다.
+    인간-컴퓨터 상호작용(HCI)과 강화학습에 관심이 있습니다.
+  - >-
+    최근에는 게임과 비슷한 제어 과제에서 강화학습 에이전트를 학습시키고,
+    사람들이 AI가 생성한 이미지를 어떻게 인식하는지 알아보는 사용자 실험을 하고 있습니다.
+
 links:
   - { label: "GitHub",  icon: "github", url: "https://github.com/tjdqls0508" }
-  - { label: "P4C Lab", icon: "home",   url: "https://knu-p4c-lab.github.io" }
-  - { label: "Email", icon: "mail", url: "mailto:sungbin.kim@kangwon.ac.kr" }
+  - { label: "P4C Lab", label_ko: "P4C 연구실", icon: "home",   url: "https://knu-p4c-lab.github.io" }
+  - { label: "Email", label_ko: "이메일", icon: "mail", url: "mailto:sungbin.kim@kangwon.ac.kr" }
 
 interests:
   - title: "Reinforcement Learning"
     icon: "loop"
     text: "Training agents with value-based and policy-gradient methods, with attention to what the agent observes and how training is staged."
+    title_ko: "강화학습"
+    text_ko: "가치 기반 방법과 정책 경사 방법으로 에이전트를 학습시키며, 에이전트가 무엇을 관찰하는지와 학습 단계를 어떻게 나누는지에 주목합니다."
   - title: "Human-Computer Interaction"
     icon: "person"
     text: "Designing and running user studies, and building the web tools that collect the data."
+    title_ko: "인간-컴퓨터 상호작용"
+    text_ko: "사용자 실험을 설계하고 진행하며, 데이터를 수집하는 웹 도구를 만듭니다."
   - title: "Explainable AI"
     icon: "eye"
     text: "Comparing model attributions with what people actually notice."
+    title_ko: "설명 가능한 AI"
+    text_ko: "모델의 기여도(attribution)와 사람이 실제로 알아차리는 부분을 비교합니다."
   - title: "Football Analytics"
     icon: "football"
     text: "Analyzing football data to gain insights and improve team performance."
+    title_ko: "축구 분석"
+    text_ko: "축구 데이터를 분석해 인사이트를 얻고 팀 경기력을 높이는 방법을 찾습니다."
 
 education:
   - degree: "M.S. in Data Science Department"
     school: "Kangwon National University"
     detail: "P4C Lab · Advisor: Prof. Woohyeok Choi"
     period: "Present"
+    degree_ko: "데이터사이언스학과 석사과정"
+    school_ko: "강원대학교"
+    detail_ko: "P4C 연구실 · 지도교수: 최우혁"
+    period_ko: "재학 중"
   - degree: "B.S. in Artificial Intelligence Convergence Department"
     school: "Kangwon National University"
     detail: "Minor in Cloud Convergence · P4C Lab · Advisor: Prof. Woohyeok Choi"
     period: "2020 - 2026"
+    degree_ko: "AI융합학과 학사"
+    school_ko: "강원대학교"
+    detail_ko: "부전공: 클라우드융합학과 · P4C 연구실 · 지도교수: 최우혁"
 
 publications:
   - date: "February 2025"
+    date_ko: "2025년 2월"
     title: "Adorable Visualization of Multimodal Data"
     authors: "<strong>Sungbin Kim</strong>, Woohyeok Choi"
     venue: "Proceedings of HCI Korea 2025 (HCIK '25), 1356–1362"
@@ -59,35 +87,47 @@ awards:
     title: "KNU Excellent Writing Competition"
     title_ko: "강원대학교 우수글쓰기 경진대회"
     prize: "Top Excellence Award · 2nd place"
+    prize_ko: "최우수상 · 2등"
+    host_ko: "강원대학교 글쓰기센터"
     host: "KNU Writing Center"
     highlight: true
   - date: "2025-08-27"
     title: "1st Gangwon SW Festival"
     title_ko: "제1회 강원 SW 페스티벌"
     prize: "Poster Excellence Award"
+    prize_ko: "포스터 우수상"
+    host_ko: "한림대학교 SW중심대학사업단"
     host: "Hallym University SW-Centered University Project"
   - date: "2024-11-17"
     title: "Healthcare Data Competition"
     title_ko: "헬스케어 데이터 경진대회"
     prize: "Excellence Award · 3rd place"
+    prize_ko: "우수상 · 3등"
+    host_ko: "국민건강보험공단"
     host: "National Health Insurance Service"
     url: "https://dacon.io/competitions/official/236377/talkboard/413115?page=1&dtype=recent"
   - date: "2024-10-07"
     title: "ACE Startup Ideathon"
     title_ko: "ACE 창업 아이디어톤"
     prize: "Honorable Mention"
+    prize_ko: "장려상"
+    host_ko: "강원지역혁신플랫폼"
     host: "Gangwon Regional Innovation Platform"
     url: "https://www.veritas-a.com/news/articleView.html?idxno=522731"
   - date: "2023-11-29"
     title: "MAICON Military AI Competition"
     title_ko: "국방 AI 경진대회 MAICON"
     prize: "14th place"
+    prize_ko: "14위"
+    host_ko: "과학기술정보통신부 · 국방부"
     host: "Ministry of Science and ICT · Ministry of National Defense"
     url: "https://www.hankyung.com/article/202312043189O"
   - date: "2023-09-17"
     title: "ChatGPT Level-Up Bootcamp"
     title_ko: "Chat GPT 레벨업 부트캠프"
     prize: "Grand Prize · 1st place"
+    prize_ko: "대상 · 1등"
+    host_ko: "강원지역혁신플랫폼"
     host: "Gangwon Regional Innovation Platform"
     highlight: true
 
@@ -101,3 +141,7 @@ footer:
     - "Kangwon National University (Chuncheon Campus)"
     - "Dept. of Data Science"
     - "P4C Lab"
+  lines_ko:
+    - "강원대학교 (춘천캠퍼스)"
+    - "데이터사이언스학과"
+    - "P4C 연구실"
