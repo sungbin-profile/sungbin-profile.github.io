@@ -7,12 +7,12 @@ summary: "Poster Excellence Award at the first Gangwon SW Festival."
 images:          # assets/gallery/ 안의 파일 이름. 여러 장 가능, 첫 장이 대표 사진
   - "sw-festival.jpg"
 # 아래는 한국어 모드에서 보이는 문구입니다. 지우면 영어가 그대로 나옵니다.
-title_ko: "강원 SW 페스티벌"
+title_ko: "강원 SW 페스티벌 포스터 우수상 인증"
 kind_ko: "수상"
 period_ko: "2025.08"
-summary_ko: "제1회 강원 SW 페스티벌에서 포스터 우수상 받음."
+summary_ko: "제1회 강원 SW 페스티벌에서 포스터 우수상 받음. 1회 대회라 초대 수상자임 ㅇㅇ"
 body_ko: |
-  제1회 강원 SW 페스티벌에서 우리 포스터가 포스터 우수상 받았음. 사진은 시상식 때 찍은 거임.
+  제1회 강원 SW 페스티벌에서 우리 포스터가 포스터 우수상 받았음. 1회 대회니까 초대 수상자 타이틀 가져감 ㅋㅋ 사진은 시상식 때 찍은 인증샷임.
 
   ## 정보
 
